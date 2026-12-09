@@ -2,7 +2,7 @@
 
 Landing page em português para brasileiros com empresas nos Estados Unidos. Conteúdo baseado no Google Docs fornecido por Ed Santos em 09/12/2026.
 
-HTML, CSS e JavaScript sem framework, dependências de produção ou etapa de build. A pasta `site/` é publicada pelo GitHub Actions no GitHub Pages. Para desenvolvimento, edite os arquivos da raiz e copie `index.html`, `style.css`, `script.js` e `assets/` para `site/` antes do commit.
+HTML, CSS e JavaScript sem framework, dependências de produção ou etapa de build. O GitHub Pages publica a raiz da branch `main` pelo fluxo nativo. Edite os arquivos da raiz e envie o commit para atualizar a publicação. A pasta `site/` preserva o pacote inicial de publicação e não é usada pela hospedagem.
 
 ## Contato
 
