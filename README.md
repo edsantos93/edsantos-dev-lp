@@ -4,6 +4,7 @@
 
 - `/`: versão original em azul escuro e verde-lima.
 - `/v2/`: alternativa clara inspirada na referência visual Tonu, com retrato maior, tipografia de sistema Apple com alternativas Segoe UI e Arial, botões pretos e acentos laranja. Conteúdo e canais comerciais preservados. Estilos próprios em `v2/style.css`, com reutilização do CSS base, imagens e script da versão original. O refinamento tipográfico e de preços está em `v2/refinements.css`; as fontes da primeira proposta visual permanecem arquivadas com sua licença OFL.
+- `/v3/`: proposta independente com HTML/CSS/JS próprios, SMS e WhatsApp em destaque, formulário simplificado com escolha do canal, imagens responsivas e barra móvel contextual. Notas e validação em `v3/README.md`.
 
 Landing page em português para brasileiros com empresas nos Estados Unidos. Conteúdo baseado no Google Docs fornecido por Ed Santos em 09/12/2026.
 
