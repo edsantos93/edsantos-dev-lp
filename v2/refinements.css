@@ -38,3 +38,9 @@ summary{font-size:17px;letter-spacing:-.3px;line-height:1.6;font-weight:600}
 .hero-visual .nameplate p{font-size:14px;line-height:1.65;letter-spacing:0;margin-top:10px}.hero-visual .nameplate .nameplate-experience{display:flex;align-items:center;gap:9px;font-size:13px;margin-top:13px;color:#e2e4e8}.nameplate-experience svg{width:21px;height:21px;flex-shrink:0}.nameplate-experience span{font-size:inherit;font-weight:400;letter-spacing:0}
 @media(max-width:760px){.hero-visual .nameplate{margin-left:0;margin-right:0;padding:20px}.hero-visual .nameplate p{font-size:13px}.hero-visual .nameplate .nameplate-experience{font-size:12px}}
 .lucide{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;width:22px;height:22px;flex-shrink:0}.service-icon .lucide{width:29px;height:29px;stroke-width:1.5}.trust-inner>span{display:flex;align-items:center;gap:10px}.trust-icon{width:17px;height:17px;color:var(--lime)}.benefit-list article>span .lucide{width:16px;height:16px}.faq-icon{width:19px;height:19px;color:var(--lime);margin-top:3px;transition:transform .2s}details[open] .faq-icon{transform:rotate(180deg)}summary:after{content:none;display:none}.quote-card select{background-image:url('../assets/lucide/chevron-down.svg');background-size:16px}
+/* Balanced short copy; longer text uses widow-aware wrapping where supported. */
+h1,h2,h3,summary,.eyebrow,.card-label,.nameplate p{ text-wrap:balance; }
+p,li{ text-wrap:pretty; overflow-wrap:break-word; }
+.hero-lead,.body-copy,.service-card p,.quote-card>p,.benefit-list p,.steps p,.ads-note p,.closing p,.form-note,.form-explain,.price-note,.section-note{ text-wrap:balance; }
+.nameplate-experience span,.price strong,.contact-price strong{ white-space:nowrap; }
+summary .faq-icon{ flex-shrink:0; }
