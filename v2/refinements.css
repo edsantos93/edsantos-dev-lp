@@ -35,3 +35,5 @@ summary{font-size:17px;letter-spacing:-.3px;line-height:1.6;font-weight:600}
 @media(max-width:380px){h1{font-size:38px;letter-spacing:-1.5px}.hero-actions{gap:14px}.hero-actions .button{font-size:12px}.hero-actions .text-link{font-size:11px}.price strong .price-amount{font-size:54px}.contact-intro h2{font-size:33px}.services h2{font-size:29px}.brand{font-size:24px}}
 #titulo{font-size:clamp(26px,4.1vw,59px);letter-spacing:-1.8px}#titulo .headline-line{display:block;white-space:nowrap;color:var(--ink)}
 @media(max-width:760px){#titulo{font-size:clamp(24px,7.5vw,38px);letter-spacing:-1px;line-height:1.2}}
+.hero-visual .nameplate p{font-size:14px;line-height:1.65;letter-spacing:0;margin-top:10px}.hero-visual .nameplate .nameplate-experience{display:flex;align-items:center;gap:9px;font-size:13px;margin-top:13px;color:#e2e4e8}.nameplate-experience svg{width:21px;height:21px;flex-shrink:0}.nameplate-experience span{font-size:inherit;font-weight:400;letter-spacing:0}
+@media(max-width:760px){.hero-visual .nameplate{margin-left:0;margin-right:0;padding:20px}.hero-visual .nameplate p{font-size:13px}.hero-visual .nameplate .nameplate-experience{font-size:12px}}
