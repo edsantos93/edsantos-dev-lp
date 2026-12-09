@@ -11,6 +11,8 @@ HTML, CSS e JavaScript sem framework, dependências de produção ou etapa de bu
 
 ## Contato
 
+Os ícones da versão clara são SVGs oficiais da biblioteca Lucide 0.468.0, servidos localmente. Arquivos em `assets/lucide/`; licença em `assets/lucide-LICENSE.txt`. Serviços, experiência, confirmações, FAQ e seletor usam essa mesma biblioteca.
+
 O formulário monta uma mensagem e abre o WhatsApp para +55 21 99811-4028. O visitante precisa enviá-la. Nenhum lead é armazenado pelo site, e abrir o aplicativo não é confirmação de recebimento. SMS abre o aplicativo de mensagens e pode envolver tarifas internacionais. O número é brasileiro; o recebimento de SMS depende da operadora e do aparelho.
 
 ## Publicação de teste
