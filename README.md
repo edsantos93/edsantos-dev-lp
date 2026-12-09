@@ -1,5 +1,10 @@
 # edsantos.dev
 
+## Versões visuais
+
+- `/`: versão original em azul escuro e verde-lima.
+- `/v2/`: alternativa clara inspirada na referência visual Tonu, com retrato maior, tipografia Josefin Sans, botões pretos e acentos laranja. Conteúdo e canais comerciais preservados. Estilos próprios em `v2/style.css`, com reutilização do CSS base, imagens e script da versão original. A fonte local está acompanhada da licença OFL em `v2/FONT-LICENSE.txt`.
+
 Landing page em português para brasileiros com empresas nos Estados Unidos. Conteúdo baseado no Google Docs fornecido por Ed Santos em 09/12/2026.
 
 HTML, CSS e JavaScript sem framework, dependências de produção ou etapa de build. O GitHub Pages publica a raiz da branch `main` pelo fluxo nativo. Edite os arquivos da raiz e envie o commit para atualizar a publicação. A pasta `site/` preserva o pacote inicial de publicação e não é usada pela hospedagem.
