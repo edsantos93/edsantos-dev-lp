@@ -1,0 +1,35 @@
+/* Professional system typography and clearer commercial hierarchy. */
+:root{--font-system:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+body,h1,h2,h3,.brand,.button,.eyebrow,nav,.price,.portrait-label,.card-label,.tags,.preview-caption,.steps article>span,.contact-price,.nameplate,.vertical-label,summary{font-family:var(--font-system)}
+.eyebrow:before,.eyebrow:after{content:none;display:none}
+.eyebrow,.hero .eyebrow,.eyebrow.dark{font-size:12px;font-weight:600;letter-spacing:1.1px;line-height:1.6}
+.hero-watermark,.section:before{display:none}
+.hero{padding-top:74px;padding-bottom:66px}
+h1{font-size:clamp(46px,4.3vw,62px);line-height:1.1;letter-spacing:-2.4px;font-weight:700}
+h2,.services h2,.benefits h2,.faq h2,.project h2{font-size:clamp(32px,3vw,42px);line-height:1.18;letter-spacing:-1.5px;font-weight:650}
+h3,.service-card h3{font-size:25px;line-height:1.25;letter-spacing:-.7px;font-weight:650}
+.brand{font-size:27px;letter-spacing:-1.2px}.brand span{font-weight:400}
+nav{font-size:14px}.button{font-size:14px;letter-spacing:0;font-weight:600;padding-top:15px;padding-bottom:15px}
+.hero-lead,.body-copy,.service-card p,.benefits .body-copy{font-size:16px;line-height:1.8;color:#57616c}
+.price{display:flex;flex-direction:column;align-items:flex-start;gap:3px;margin-top:25px;font-size:15px;line-height:1.5;color:#626973}
+.price strong{display:inline-flex;align-items:baseline;gap:8px;margin:0;font-family:var(--font-system);line-height:1.1;letter-spacing:-1.5px;font-weight:700;color:var(--ink)}
+.price strong .price-currency{font-size:25px;letter-spacing:-.5px;font-weight:500;color:#555d67}
+.price strong .price-amount{font-size:66px;letter-spacing:-2.8px;color:var(--ink);font-weight:750}
+.contact-price{font-size:15px;display:flex;flex-direction:column;align-items:flex-start;gap:5px;color:#626973}
+.contact-price strong{display:inline-flex;align-items:baseline;gap:7px;line-height:1.15;color:var(--ink)}
+.contact-price .price-currency{font-size:21px;font-weight:500;color:#555d67}
+.contact-price .price-amount{font-size:48px;font-weight:750;letter-spacing:-2px;color:var(--ink)}
+.contact-intro h2{font-size:46px;letter-spacing:-1.8px;line-height:1.2}
+.quote-card h2{font-size:28px;line-height:1.2;letter-spacing:-.9px;font-weight:650}
+.quote-card .card-label{font-size:11px;font-weight:600;letter-spacing:.8px}
+.quote-card>p{line-height:1.75}.quote-card input,.quote-card select,.quote-card textarea{font-size:16px!important}
+.service-card{padding-top:36px;padding-bottom:36px}.service-card p{margin-top:14px}
+.steps h3{font-size:22px;line-height:1.3;letter-spacing:-.6px}.steps article>span{font-size:11px;font-weight:600}
+.benefit-list h3{font-size:21px;letter-spacing:-.5px}.benefit-list p{font-size:15px}
+summary{font-size:17px;letter-spacing:-.3px;line-height:1.6;font-weight:600}
+.ads-note h3{font-size:23px}.closing h2{font-size:50px;letter-spacing:-1.7px;line-height:1.15}
+.nameplate>span{font-size:19px;letter-spacing:2px}.nameplate p{font-size:12px;letter-spacing:.4px}
+.text-link{font-weight:600}.trust-inner{font-size:13px}.tags span{font-size:12px}
+@media(max-width:1050px){h1{font-size:49px}.contact-intro h2{font-size:40px}.price strong .price-amount{font-size:60px}}
+@media(max-width:760px){.hero{padding-top:40px;padding-bottom:38px}.hero-grid{gap:32px}.hero .eyebrow{font-size:10px;letter-spacing:.7px;max-width:100%;margin-bottom:19px}h1{font-size:44px;line-height:1.1;letter-spacing:-1.8px}.price{margin-top:22px;font-size:14px}.price strong .price-amount{font-size:58px;letter-spacing:-2.3px}.price strong .price-currency{font-size:23px}.hero-lead{font-size:15px;line-height:1.8}.hero-actions{gap:18px}.hero-actions .button{font-size:13px}.hero-actions .text-link{font-size:12px}.eyebrow,.eyebrow.dark{font-size:11px;letter-spacing:.8px}.contact-intro h2{font-size:36px;letter-spacing:-1.3px}.contact-price .price-amount{font-size:44px}.contact-price .price-currency{font-size:19px}.services h2,.benefits h2,.faq h2,.project h2,h2{font-size:32px;letter-spacing:-1.1px}.quote-card h2{font-size:26px}.service-card h3{font-size:24px}.service-card p{font-size:15px}.steps h3{font-size:21px}.closing h2{font-size:39px;letter-spacing:-1.3px}.benefit-list h3{font-size:20px}summary{font-size:16px}.nameplate>span{font-size:18px}.mobile-bar .button{font-size:13px}.section-heading h2 br{display:none}}
+@media(max-width:380px){h1{font-size:38px;letter-spacing:-1.5px}.hero-actions{gap:14px}.hero-actions .button{font-size:12px}.hero-actions .text-link{font-size:11px}.price strong .price-amount{font-size:54px}.contact-intro h2{font-size:33px}.services h2{font-size:29px}.brand{font-size:24px}}

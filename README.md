@@ -3,7 +3,7 @@
 ## Versões visuais
 
 - `/`: versão original em azul escuro e verde-lima.
-- `/v2/`: alternativa clara inspirada na referência visual Tonu, com retrato maior, tipografia Josefin Sans, botões pretos e acentos laranja. Conteúdo e canais comerciais preservados. Estilos próprios em `v2/style.css`, com reutilização do CSS base, imagens e script da versão original. A fonte local está acompanhada da licença OFL em `v2/FONT-LICENSE.txt`.
+- `/v2/`: alternativa clara inspirada na referência visual Tonu, com retrato maior, tipografia de sistema Apple com alternativas Segoe UI e Arial, botões pretos e acentos laranja. Conteúdo e canais comerciais preservados. Estilos próprios em `v2/style.css`, com reutilização do CSS base, imagens e script da versão original. O refinamento tipográfico e de preços está em `v2/refinements.css`; as fontes da primeira proposta visual permanecem arquivadas com sua licença OFL.
 
 Landing page em português para brasileiros com empresas nos Estados Unidos. Conteúdo baseado no Google Docs fornecido por Ed Santos em 09/12/2026.
 
@@ -16,3 +16,4 @@ O formulário monta uma mensagem e abre o WhatsApp para +55 21 99811-4028. O vis
 ## Publicação de teste
 
 A página usa `noindex, follow` enquanto estiver em revisão. Não há domínio personalizado, tag de anúncios ou analytics. Antes de produção, definir domínio/canonical, política de dados conforme a operação real, e-mail ou endpoint para recebimento e medição de conversões. Não reutilizar tags de outros projetos. O retrato foi fornecido pelo proprietário; a imagem da HigiClean é captura do projeto indicado pelo próprio usuário.
+
